@@ -1,0 +1,33 @@
+{
+  "portalHost": "172.16.50.4",
+  "categories": [
+    {
+      "group": "Movies",
+      "items": [
+        {"label": "English Movies", "url": "http://172.16.50.7/DHAKA-FLIX-7/English%20Movies/"},
+        {"label": "English Movies 1080p", "url": "http://172.16.50.14/DHAKA-FLIX-14/English%20Movies%20%281080p%29/"},
+        {"label": "Hindi Movies", "url": "http://172.16.50.14/DHAKA-FLIX-14/Hindi%20Movies/"},
+        {"label": "South Indian Movies", "url": "http://172.16.50.14/DHAKA-FLIX-14/SOUTH%20INDIAN%20MOVIES/South%20Movies/"},
+        {"label": "South-Movie Hindi Dubbed", "url": "http://172.16.50.14/DHAKA-FLIX-14/SOUTH%20INDIAN%20MOVIES/Hindi%20Dubbed/"},
+        {"label": "Kolkata Bangla Movies", "url": "http://172.16.50.7/DHAKA-FLIX-7/Kolkata%20Bangla%20Movies/"},
+        {"label": "Satyajit Ray Films", "url": "http://172.16.50.7/DHAKA-FLIX-7/Kolkata%20Bangla%20Movies/Satyajit%20Ray%20Films/"},
+        {"label": "Animation Movies", "url": "http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies/"},
+        {"label": "Animation Movies 1080p", "url": "http://172.16.50.14/DHAKA-FLIX-14/Animation%20Movies%20%281080p%29/"},
+        {"label": "Foreign Language Movies", "url": "http://172.16.50.7/DHAKA-FLIX-7/Foreign%20Language%20Movies/"},
+        {"label": "IMDb Top-250 Movies", "url": "http://172.16.50.14/DHAKA-FLIX-14/IMDb%20Top-250%20Movies/"},
+        {"label": "3D Movies", "url": "http://172.16.50.7/DHAKA-FLIX-7/3D%20Movies/"}
+      ]
+    },
+    {
+      "group": "TV Series",
+      "items": [
+        {"label": "TV & WEB Series", "url": "http://172.16.50.12/DHAKA-FLIX-12/TV-WEB-Series/"},
+        {"label": "Korean TV & WEB Series", "url": "http://172.16.50.14/DHAKA-FLIX-14/KOREAN%20TV%20%26%20WEB%20Series/"},
+        {"label": "Cartoon TV Series", "url": "http://172.16.50.9/DHAKA-FLIX-9/Anime%20%26%20Cartoon%20TV%20Series/"},
+        {"label": "Documentary", "url": "http://172.16.50.9/DHAKA-FLIX-9/Documentary/"},
+        {"label": "WWE & AEW Wrestling", "url": "http://172.16.50.9/DHAKA-FLIX-9/WWE%20%26%20AEW%20Wrestling/"},
+        {"label": "Award & TV Shows", "url": "http://172.16.50.9/DHAKA-FLIX-9/Awards%20%26%20TV%20Shows/"}
+      ]
+    }
+  ]
+}
